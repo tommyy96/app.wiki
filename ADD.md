@@ -8,7 +8,9 @@ The app is targeting older users whose memories are not so good. These users wil
 
 ## Experience ##
 
-Bob is an older man and has some issues remembering names. He decides to try out (AppName). When he opens it, he enters the names and info of all of the people he vaguely remembers. 
+Bob is an older man and has some issues remembering names. He decides to try out (AppName). When he opens it, he enters the names and info of all of the people he vaguely remembers. As he uses it, he begins to feel more and more familiar with the people's names. He likes the simple app design and feels good using it.
+
+
 
 ## Technical ##
 
@@ -38,6 +40,23 @@ This lets the user add a new person to the list. They must enter a name and fact
 ### Data Models ###
 ## MVP Milestones ##
 ### Week of July 13 ###
+Start MVP
+
+-Finish people list (1 day)
+-Finish person screen (1 day)
+-Finish editing/new person  screen (1 day)
+
+Finish MVP
+
 ### Week of July 20 ###
+Start quizzing feature
+
+-Finish quizzing feature (3 days)
+-
+
 ### Week of July 27 ###
+
+
 ### Week of August 3 ###
+
+-Polish UI (all the extra time)
