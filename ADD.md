@@ -42,17 +42,17 @@ This lets the user add a new person to the list. They must enter a name and fact
 ### Week of July 13 ###
 Start MVP
 
--Finish people list (1 day)
--Finish person screen (1 day)
--Finish editing/new person  screen (1 day)
+-Finish people list (2 days)
+-Finish person screen (2 days)
 
-Finish MVP
 
 ### Week of July 20 ###
-Start quizzing feature
 
+-Finish editing/new person screen (2 days)
+Finish MVP
+
+Start quizzing feature
 -Finish quizzing feature (3 days)
--
 
 ### Week of July 27 ###
 
