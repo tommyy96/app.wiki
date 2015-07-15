@@ -11,12 +11,11 @@ The app is targeting older users whose memories are not so good. These users wil
 Bob is an older man and has some issues remembering names. He decides to try out (AppName). When he opens it, he enters the names and info of all of the people he vaguely remembers. As he uses it, he begins to feel more and more familiar with the people's names. He likes the simple app design and feels good using it.
 
 
-
 ## Technical ##
 
 ### External Services ###
 
-(unknown)
+None so far
 
 ### Screens ###
 
@@ -38,21 +37,26 @@ This lets the user add a new person to the list. They must enter a name and fact
 
 ### View/View Controllers/Classes ###
 
+PersonListViewController
 
+PersonViewController
+
+EditPersonViewController
+
+NewPersonViewController
 
 ### Data Models ###
 ## MVP Milestones ##
 ### Week of July 13 ###
 Start MVP
 
--Finish people list (2 days)
-
--Finish person screen (2 days)
+* Finish people list (2 days)
+* Finish person screen (2 days)
 
 
 ### Week of July 20 ###
 
--Finish editing/new person screen (2 days)
+    Finish editing/new person screen (2 days)
 
 Finish MVP
 
@@ -60,9 +64,8 @@ Test the app with 5 users
 
 Start quizzing feature
 
--Finish matching quiz (3 days)
-
--Finish flashcard quiz (3 days)
+* Finish matching quiz (3 days)
+* Finish flashcard quiz (3 days)
 
 ### Week of July 27 ###
 
@@ -71,9 +74,8 @@ Finish quizzing feature
 
 Start adding basic instructions
 
--Add instructions for adding people to the list (2 days)
-
--Add instructions for quizzes (2 days)
+* Add instructions for adding people to the list (2 days)
+* Add instructions for quizzes (2 days)
 
 Finish basic instructions
 
