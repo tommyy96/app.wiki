@@ -1,6 +1,6 @@
 ## Objective ##
 
-(AppName)is an app that helps people remember the names of people they've met. It contains a list of people that the user is trying to remember.
+(AppName) is an app that helps people remember the names of people they've met. It contains a list of people that the user is trying to remember.
 
 ## Audience ##
 
@@ -37,6 +37,9 @@ New Person
 This lets the user add a new person to the list. They must enter a name and facts about the person, but the picture is not required. There is a confirm button that creates a new person in the person list and a cancel button that does not create a new person. Both buttons go back to the person list.
 
 ### View/View Controllers/Classes ###
+
+
+
 ### Data Models ###
 ## MVP Milestones ##
 ### Week of July 13 ###
@@ -51,11 +54,23 @@ Start MVP
 -Finish editing/new person screen (2 days)
 Finish MVP
 
+Test the app with 5 users
+
 Start quizzing feature
--Finish quizzing feature (3 days)
+-Finish matching quiz (3 days)
+-Finish flashcard quiz (3 days)
 
 ### Week of July 27 ###
 
+Finish quizzing feature
+
+
+Start adding basic instructions
+-Add instructions for adding people to the list (2 days)
+-Add instructions for quizzes (2 days)
+Finish basic instructions
+
+Test app with 10 people
 
 ### Week of August 3 ###
 
