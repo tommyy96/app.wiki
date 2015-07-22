@@ -50,8 +50,8 @@ NewPersonViewController
 ### Week of July 13 ###
 Start MVP
 
-* Finish people list (2 days)
-* Finish person screen (2 days)
+* Finish people list (2 days) (finished)
+* Finish person screen (2 days) (finished)
 
 
 ### Week of July 20 ###
