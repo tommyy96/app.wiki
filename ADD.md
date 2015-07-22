@@ -29,11 +29,7 @@ This is a screen that shows one person's info. It includes the person's name, a 
 
 Edit
 
-This allows the user to change the info that was previously on that person's screen. There is a done button that updates the info and a cancel button that does not save the changes. Both buttons go back to the previously visited person.
-
-New Person
-
-This lets the user add a new person to the list. They must enter a name and facts about the person, but the picture is not required. There is a confirm button that creates a new person in the person list and a cancel button that does not create a new person. Both buttons go back to the person list.
+This allows the user to change the info that was previously on that person's screen. There is a done button that updates the info and a cancel button that does not save the changes. Both buttons go back to the previously visited person. This screen is also used when creating a new person to add to the list.
 
 ### View/View Controllers/Classes ###
 
@@ -43,9 +39,9 @@ PersonViewController
 
 EditPersonViewController
 
-NewPersonViewController
-
 ### Data Models ###
+
+
 ## MVP Milestones ##
 ### Week of July 13 ###
 Start MVP
@@ -56,7 +52,7 @@ Start MVP
 
 ### Week of July 20 ###
 
-*Finish editing/new person screen (2 days)
+*Finish editing/new person screen (2 days) (finish by end of July 22nd)
 
 Finish MVP
 
@@ -65,9 +61,10 @@ Test the app with 5 users
 Start quizzing feature
 
 * Finish matching quiz (3 days)
-* Finish flashcard quiz (3 days)
 
 ### Week of July 27 ###
+
+* Finish flashcard quiz (3 days)
 
 Finish quizzing feature
 
