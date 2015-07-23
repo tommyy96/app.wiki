@@ -46,13 +46,13 @@ EditPersonViewController
 ### Week of July 13 ###
 Start MVP
 
-* Finish people list (2 days) (finished)
-* Finish person screen (2 days) (finished)
+- [] Finish people list (2 days) (finished)
+- [] Finish person screen (2 days) (finished)
 
 
 ### Week of July 20 ###
 
-*Finish editing/new person screen (2 days) (finish by end of July 22nd)
+* Finish editing/new person screen (2 days) (finish by end of July 22nd)
 
 Finish MVP
 
@@ -60,14 +60,17 @@ Test the app with 5 users
 
 Start quizzing feature
 
-* Finish matching quiz (3 days)
+* Finish matching quiz (5 days)
 
 ### Week of July 27 ###
 
-* Finish flashcard quiz (3 days)
+* Finish flashcard quiz (5 days)
+
+Test app with 10 people
+
+### Week of August 3 ###
 
 Finish quizzing feature
-
 
 Start adding basic instructions
 
@@ -75,11 +78,5 @@ Start adding basic instructions
 * Add instructions for quizzes (2 days)
 
 Finish basic instructions
-
-Test app with 10 people
-
-Polish UI
-
-### Week of August 3 ###
 
 Polish UI
